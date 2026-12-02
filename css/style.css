@@ -185,3 +185,22 @@ a:hover {
     font-style: italic;
     color: #666;
 }
+
+/* Mobile: stack photo above the welcome text */
+@media (max-width: 640px) {
+    .landing-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        justify-items: center;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 160px;
+    }
+
+    .landing-grid > div {
+        text-align: left;
+        width: 100%;
+    }
+}
